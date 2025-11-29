@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <style>
+      .bg { fill: rgba(0,0,0,0.0); }
+      .panel { fill: rgba(0,0,0,0.55); rx: 12; }
+      .title { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; font-weight:700; font-size:30px; fill: #ffffff; }
+      .desc { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; font-weight:500; font-size:18px; fill: #ffffff; }
+      .highlight { fill: #10b981; font-weight:700; font-size:20px; }
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="720" />
+  <!-- Top-left overlay -->
+  <g transform="translate(48,44)">
+    <rect x="0" y="0" width="640" height="120" rx="12" fill="rgba(0,0,0,0.60)" />
+    <text x="24" y="40" class="title">Writing — Real-Time Text Analyzer</text>
+    <text x="24" y="78" class="desc">Instant word count, read time &amp; Flesch score — paste text to preview</text>
+    <text x="540" y="78" class="highlight">Read time: 1 min</text>
+  </g>
+</svg>
